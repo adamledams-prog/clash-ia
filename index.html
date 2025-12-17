@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash IA - Sélection de Difficulté</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Clash IA</h1>
+        <p class="subtitle">Choisissez votre niveau de difficulté</p>
+        
+        <div class="difficulty-selector">
+            <div class="difficulty-card" data-difficulty="facile" onclick="startGame('facile')">
+                <div class="icon">😊</div>
+                <h2>Facile</h2>
+                <p>Idéal pour les débutants</p>
+                <button>Jouer</button>
+            </div>
+            
+            <div class="difficulty-card" data-difficulty="difficile" onclick="startGame('difficile')">
+                <div class="icon">😎</div>
+                <h2>Difficile</h2>
+                <p>Pour les joueurs expérimentés</p>
+                <button>Jouer</button>
+            </div>
+            
+            <div class="difficulty-card" data-difficulty="hardcore" onclick="startGame('hardcore')">
+                <div class="icon">🔥</div>
+                <h2>Hardcore</h2>
+                <p>Défi extrême!</p>
+                <button>Jouer</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

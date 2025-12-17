@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash IA - Difficile</title>
+    <link rel="stylesheet" href="game-style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="header">
+            <button class="back-btn" onclick="window.location.href='index.html'">← Retour</button>
+            <h1>Mode Difficile 😎</h1>
+            <div class="stats">
+                <span class="timer">⏱️ <span id="timer">0:00</span></span>
+                <span class="score">🎯 <span id="score">0</span></span>
+            </div>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message ai-message">
+                <div class="avatar">🤖</div>
+                <div class="message-content">
+                    <p>Prêt pour un vrai défi ? Montre-moi ce que tu sais faire !</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="input-area">
+            <div class="mic-button" id="micButton">
+                <span class="mic-icon">🎤</span>
+            </div>
+            <div class="status-text" id="statusText">Cliquez sur le micro pour parler</div>
+        </div>
+    </div>
+    
+    <script src="game-script.js"></script>
+    <script>
+        // Initialiser avec la difficulté difficile
+        initGame('difficile');
+    </script>
+</body>
+</html>
